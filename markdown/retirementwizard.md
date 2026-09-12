@@ -44,7 +44,7 @@
 </div>
 <div class="text">
 
-### Summary
+### Retirement Wizard
 After finding success launching a guided retirement planner for financial advisors, the product team set sights on a new audience: self-service retirement planning. This new audience brought challenges, as we needed to adapt a product meant for experts to one that novices would be able to navigate and understand. After simplifying the onboarding wizard, we saw a 44% increase in conversion for this step of the planning process. 
 
 ### Key Insights
