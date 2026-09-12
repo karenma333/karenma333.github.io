@@ -39,7 +39,7 @@
 
 <div class="splash">
 
-![Image of new navigation](./public/images/splashNav.png)
+![Image of new navigation](./public/images/splashJobsRedesign.png)
 
 </div>
 <div class = "text">
