@@ -4,7 +4,7 @@
 /*Generic Styles*/
 body{
   font-family: 'DM Sans', sans-serif;
-  background-color:#FFFFFF;
+  background-color:#FFFEF9;
   color:#303342;
   font-size: 16px;
   line-height: 24px;
@@ -59,23 +59,19 @@ a, a:hover{
   padding-top: 16px;
   padding-bottom: 24px;
 }
-.buttonLink:hover, .back:hover{
-  border: 1px solid black;
-  color: black;
-  background-color: white;
-  text-decoration:underline;
-  box-shadow: 4px 4px 2px black;
-
-}
 img{
   width:100%;
-  margin-bottom:24px;
+  margin-bottom:48px;
+  border: 1px solid black;
+  box-shadow: 8px 8px black;
+
 }
 .imageGallery{
   max-width: 800px;
   display:flex;
   align-self: center;
-  margin: 32px 0 0 0;
+  flex-direction: column;
+  margin: 32px 0 0 32px;
 }
 .imageGallery img{
   max-height:600px;
