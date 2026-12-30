@@ -73,6 +73,7 @@ img{
   flex-direction: column;
 }
 .imageGallery img{
+  max-height:600px;
 
 }
 .writeup{
