@@ -87,14 +87,6 @@ img{
 .text p{
   margin-bottom: 16px;
 }
-.projList{
-  display:flex;
-  flex-wrap: wrap;
-
-}
-.projList a{
-  width:100%;
-}
 
 .projList:hover{
   animation:wiggle 1s;
@@ -138,10 +130,6 @@ img{
   -webkit-transform: rotate(5deg);
 
 }
-.projBar{
-  flex-direction:row;
-  justify-content: center;
-}
 .about{
   margin-bottom: 32px;
   border-bottom: 1px black solid;
@@ -184,9 +172,8 @@ main{
   height:96px;
   display: flex;
   padding:16px;
-}
-a:hover p{
-  text-decoration: underline;
+  flex-wrap: wrap;
+
 }
 .tag{
   height:32px; 
