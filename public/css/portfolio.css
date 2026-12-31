@@ -125,6 +125,7 @@ img:hover{
 }
 .navbar a h1{
   display:inline-block;
+  font-weight: 500;
 
 }
 
