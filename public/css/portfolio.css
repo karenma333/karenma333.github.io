@@ -14,7 +14,7 @@ body{
 h1{
   font-size: 24px;
   margin:0;
-  font-weight:700;
+  font-weight:600;
 }
 h2{
   font-size:22px;
@@ -173,7 +173,7 @@ a:hover p{
   font-size:12px;
 }
 
-@media screen and (max-width: 1440px){
+@media (max-width: 1440px){
 main{
  width:inherit;
  margin: 0 12px 0 12px;
@@ -184,10 +184,27 @@ main{
   margin-right:48px;
 }
 .imageGallery{
+  max-width: 800px;
+}
+}
+@media (max-width: 1280px){
+.imageGallery{
   max-width: 600px;
 }
 }
-@media screen and (max-width: 800px){
+@media (max-width: 1000px){
+.about{
+  margin-top: 32px;
+}
+ .writeup{
+  display:block;
+}
+
+.imageGallery{
+  max-width: none;
+}
+}
+@media (max-width: 800px){
 main{
   margin: 0
   width:inherit;
