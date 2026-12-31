@@ -91,6 +91,10 @@ img{
 .projList:hover{
   animation:wiggle 1s;
 }
+.projList:hover .projTitle{
+  text-decoration: underline;
+}
+
 @keyframes wiggle {
     0% { transform: rotate(-2deg); 
       -webkit-transform: rotate(-2deg);
