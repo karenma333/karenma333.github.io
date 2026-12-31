@@ -12,17 +12,18 @@ body{
   margin:0;
 }
 h1{
-  font-size: 18px;
+  font-size: 24px;
   margin:0;
   font-weight:700;
 }
 h2{
-  font-size:18px;
-  font-weight:700;
+  font-size:22px;
+  font-weight:600;
+  line-height: 33px;
 }
-h3{
-  font-size:20px;
-  font-weight:500;
+h3, .subtitle p{
+  font-size:18px;
+  font-weight:600;
 }
 h4{
   font-size:16px;
@@ -81,7 +82,7 @@ img{
 
 }
 .text{
-  max-width: 480px;
+  max-width: 600px;
   margin-bottom:32px;
 }
 .text p{
@@ -117,12 +118,15 @@ img{
   margin-top:120px;
 
 }
+.about h1{
+  font-weight: 500;
+  line-height: 36px;
+}
 .links ul{
   list-style: none;
   padding-left: 0;
 }
 .title{
-  height:72px;
   padding: 0 24px 0 24px;
   margin-top: 24px;
 }
@@ -169,18 +173,41 @@ a:hover p{
   font-size:12px;
 }
 
-@media screen and (max-width: 1600px){
+@media screen and (max-width: 1440px){
 main{
- /* width: 920px;*/
+ width:inherit;
+ margin: 0 12px 0 12px;
+}
+.home{
+  width:inherit;
+  margin-left:48px;
+  margin-right:48px;
+}
+.imageGallery{
+  max-width: 600px;
 }
 }
-@media screen and (max-width: 1000px){
+@media screen and (max-width: 800px){
 main{
-  margin: 24px 32px 0 32px;
-  flex-wrap: wrap;
-  width:auto;
+  margin: 0
+  width:inherit;
 }
-.content{
-  width:100%;
+.home{
+  width:inherit;
+}
+.about{
+  margin-top: 32px;
+}
+.projects, .writeup{
+  display:block;
+}
+.projList{
+  margin-bottom:20px;
+}
+.imageGallery{
+  max-width: none;
+}
+img{
+  margin-bottom:20px;
 }
 }
