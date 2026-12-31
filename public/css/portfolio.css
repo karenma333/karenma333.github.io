@@ -218,8 +218,16 @@ main{
 img{
   width:inherit;
 }
+.text{
+  flex-shrink:0;
+}
+}
+@media (max-width: 1440px){
+.text{
+  flex-shrink: 1;
 }
 
+}
 @media (max-width: 1000px){
 .about{
   margin-top: 32px;
